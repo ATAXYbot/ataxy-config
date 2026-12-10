@@ -2,7 +2,7 @@
   "ok": true,
   "policyEpoch": "epoch_v1",
   "apkDownloadUrl": "https://github.com/ATAXYbot/ATAXYbot/releases/latest",
-  "updatedAt": "2026-12-10T16:52:06.126Z",
+  "updatedAt": "2026-12-10T16:52:12.870Z",
   "systemConfig": {
     "id": "bfbee0af-d61e-4da5-afd2-1617499183a8",
     "is_paid_mode": true,
@@ -31,15 +31,9 @@
         "free_chat": false,
         "prewritten_prompts": false
       },
-      "promo_codes": [
-        {
-          "desc": "Verification test",
-          "code": "VERIFY99",
-          "value": 20,
-          "discountType": "flat",
-          "isActive": true
-        }
-      ]
+      "promo_codes": [],
+      "promo_ui_enabled": true,
+      "apk_download_url": "https://github.com/ATAXYbot/ATAXYbot/releases/latest"
     }
   },
   "batches": [
