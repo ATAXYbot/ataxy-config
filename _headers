@@ -1,5 +1,6 @@
-/live-config.json
+/*
   Access-Control-Allow-Origin: *
   Access-Control-Allow-Methods: GET, HEAD, OPTIONS
   Access-Control-Allow-Headers: Content-Type, Accept
+/live-config.json
   Cache-Control: public, max-age=15, s-maxage=15, stale-while-revalidate=60
