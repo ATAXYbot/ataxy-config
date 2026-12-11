@@ -2,7 +2,7 @@
   "ok": true,
   "policyEpoch": "epoch_v1",
   "apkDownloadUrl": "https://github.com/ATAXYbot/ATAXYbot/releases/latest",
-  "updatedAt": "2026-12-11T22:18:30.257Z",
+  "updatedAt": "2026-12-11T22:18:49.995Z",
   "systemConfig": {
     "id": "bfbee0af-d61e-4da5-afd2-1617499183a8",
     "is_paid_mode": true,
@@ -98,7 +98,7 @@
     {
       "id": "a29604b1-8fd5-4632-a7e2-5c2786deb717",
       "name": "kkkkk",
-      "price": 6,
+      "price": 789,
       "validity": "",
       "unlocks": "neet bank (english) , jee bank (hindi)",
       "is_active": true,
