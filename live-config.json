@@ -3,10 +3,10 @@
   "policyEpoch": "epoch_v1",
   "apkDownloadUrl": "https://github.com/ATAXYbot/ATAXYbot/releases/latest",
   "partnerUnlinkFee": {
-    "enabled": true,
+    "enabled": false,
     "price": 11
   },
-  "updatedAt": "2026-12-14T17:55:13.296Z",
+  "updatedAt": "2026-12-14T17:55:24.993Z",
   "systemConfig": {
     "id": "bfbee0af-d61e-4da5-afd2-1617499183a8",
     "is_paid_mode": true,
@@ -50,7 +50,7 @@
       ],
       "promo_ui_enabled": true,
       "apk_download_url": "https://github.com/ATAXYbot/ATAXYbot/releases/latest",
-      "partner_unlink_fee_enabled": true,
+      "partner_unlink_fee_enabled": false,
       "partner_unlink_fee_price": 11
     }
   },
@@ -142,7 +142,7 @@
       "price": 11,
       "validity": "One-Time Unlink",
       "unlocks": "study_partner_unlink",
-      "is_active": true,
+      "is_active": false,
       "hidden": true
     }
   ],
